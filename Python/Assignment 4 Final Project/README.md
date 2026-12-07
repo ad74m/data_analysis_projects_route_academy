@@ -2,7 +2,7 @@
 
 An end-to-end analysis of supply chain orders and supplier data using **Pandas** and **NumPy**: loading, cleaning, merging, answering 8 business questions and exporting a clean master dataset.
 
-**Author:** Adham Ashraf Saeed
+**Author:** Adham Ashraf
 
 **Dataset:** [Google Drive](https://drive.google.com/drive/folders/1RQMGgnVmCz90-74MhEZZvzHPUlIgnnk8?usp=sharing)
 
