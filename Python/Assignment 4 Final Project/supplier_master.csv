@@ -1,0 +1,13 @@
+Supplier_ID,Supplier_Name,Country,Supplier_Tier,Contract_Start_Year,Payment_Terms_Days,ISO_Certified
+SUP-01,Nile Components Co.,Egypt,A,2015,30,Yes
+SUP-02,Gulf Packaging Solutions,UAE,A,2017,45,Yes
+SUP-03,EuroTech Industrial,Germany,A,2016,60,Yes
+SUP-04,Delta Textiles,Egypt,B,2019,30,No
+SUP-05,Pharma Source Ltd.,Switzerland,A,2014,45,Yes
+SUP-06,Sinai Foods Trading,Egypt,B,2018,30,Yes
+SUP-07,Orient Electronics,China,C,2021,90,No
+SUP-08,Atlas Industrial Supply,Turkey,B,2020,45,Yes
+SUP-09,Cairo Pack & Print,Egypt,B,2019,30,No
+SUP-10,Bosphorus Apparel,Turkey,B,2022,60,No
+SUP-11,Shenzhen Fast Parts,China,C,2022,90,No
+SUP-12,Apex Global Parts,India,B,2023,60,Yes
